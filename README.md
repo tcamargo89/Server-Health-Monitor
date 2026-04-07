@@ -37,16 +37,16 @@ python health_monitor.py --report
 
 Edite `config.json`:
 
-| Seção | Descrição |
-|---|---|
-| `checks.cpu_threshold` | Threshold de CPU (%) |
-| `checks.memory_threshold` | Threshold de memoria (%) |
-| `checks.disk_threshold` | Threshold de disco (%) |
-| `checks.custom_services` | Lista de servicos para monitorar |
-| `alerting.telegram` | Credenciais do bot Telegram |
-| `alerting.email` | Credenciais SMTP |
-| `alerting.slack` | Webhook do Slack |
-| `report.generate_html` | Gerar relatorio HTML |
+| Seção                     | Descrição                        |
+| ------------------------- | -------------------------------- |
+| `checks.cpu_threshold`    | Threshold de CPU (%)             |
+| `checks.memory_threshold` | Threshold de memoria (%)         |
+| `checks.disk_threshold`   | Threshold de disco (%)           |
+| `checks.custom_services`  | Lista de servicos para monitorar |
+| `alerting.telegram`       | Credenciais do bot Telegram      |
+| `alerting.email`          | Credenciais SMTP                 |
+| `alerting.slack`          | Webhook do Slack                 |
+| `report.generate_html`    | Gerar relatorio HTML             |
 
 ## Cron (Linux)
 
