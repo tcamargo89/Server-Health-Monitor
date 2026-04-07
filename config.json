@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "cpu_threshold": 85,
+    "memory_threshold": 85,
+    "disk_threshold": 90,
+    "disk_partitions": ["/"],
+
+    "network_check": true,
+    "load_average_check": true,
+    "running_processes_check": true,
+
+    "custom_services": []
+  },
+  "alerting": {
+    "telegram": {
+      "enabled": false,
+      "bot_token": "",
+      "chat_id": ""
+    },
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender": "",
+      "password": "",
+      "recipient": ""
+    },
+    "slack": {
+      "enabled": false,
+      "webhook_url": ""
+    },
+    "log_file": {
+      "enabled": true,
+      "path": "health.log"
+    }
+  },
+  "report": {
+    "generate_html": true,
+    "output_dir": "reports/"
+  }
+}
